@@ -1,5 +1,5 @@
 # Menstrual Phase & Ovulation Predictor
-
+ 
 Web application that uses **mcPHASES** wearable and self-reported data to predict **menstrual cycle phase** (Menstrual, Follicular, Ovulation, Luteal), **LH surge**, **ovulation date**, and **fertile window**, and shows **phase-based mindset messages** for the day or week. It also exposes **correlation** among physiological metrics and phase.
 
 ## Disclaimer
